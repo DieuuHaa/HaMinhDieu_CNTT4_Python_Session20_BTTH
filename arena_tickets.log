@@ -1,0 +1,17 @@
+2026-06-10 19:26:14,330 - WARNING - Invalid menu choice selected
+2026-06-10 19:26:15,513 - INFO - User viewed ticket list.
+2026-06-10 19:26:19,967 - WARNING - Duplicate ticket ID entered: T01
+2026-06-10 19:26:42,617 - WARNING - Invalid price input while booking ticket
+2026-06-10 19:26:47,392 - INFO - Booked new ticket T04 for Dieu
+2026-06-10 19:26:50,036 - INFO - Ticket management system closed.
+2026-06-10 19:28:08,208 - INFO - User viewed ticket list.
+2026-06-10 19:28:08,371 - WARNING - Invalid menu choice selected
+2026-06-10 19:28:11,292 - INFO - User viewed ticket list.
+2026-06-10 19:28:18,709 - WARNING - Duplicate ticket ID entered: T03
+2026-06-10 19:28:28,972 - INFO - Booked new ticket T04 for Dieu
+2026-06-10 19:28:30,167 - INFO - User viewed ticket list.
+2026-06-10 19:28:39,006 - WARNING - Cancel ticket failed - Ticket T05 not found
+2026-06-10 19:28:41,999 - WARNING - Ticket T04 has been cancelled.
+2026-06-10 19:28:43,958 - INFO - User viewed ticket list.
+2026-06-10 19:28:48,096 - INFO - Revenue report generated. Total: 1000.0
+2026-06-10 19:28:59,400 - INFO - Ticket management system closed.
